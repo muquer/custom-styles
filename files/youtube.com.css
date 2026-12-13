@@ -1,0 +1,39 @@
+img {
+    opacity: 0
+}
+
+img:hover {
+    opacity: 1
+}
+
+animated-thumbnail-overlay-view-model img {
+    opacity: 1
+}
+
+div[class*="FeedbackShapeHovered"] img {
+    opacity: 1
+}
+
+.ytThumbnailViewModelImage {
+    background: black
+}
+
+div[class*="style-scope"]>div[class*="style-scope"]+div:has(video) {
+    background: black
+}
+
+body>div[class*="theate"] video {
+    opacity: 0
+}
+
+body>div[class*="theate"] video:hover {
+    opacity: 1
+}
+
+div[id*="-containe"][role*="complementary"] {
+    opacity: 0
+}
+
+div[id*="-containe"][role*="complementary"]:hover {
+    opacity: 1
+}
