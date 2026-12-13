@@ -1,0 +1,5 @@
+/* selector for the profiles to hide*/
+a[href*="/profile-to-hide-99"] img[src*="thumbnail"] {
+    opacity: .5;
+    left: 1.9em !important
+}
