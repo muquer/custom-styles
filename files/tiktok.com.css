@@ -1,0 +1,35 @@
+h1[class*="Title"] {
+    visibility: hidden;
+    font-size: 3.1em !important;
+    white-space: wrap
+}
+
+h1[class*="Title"]:after {
+    ---profile-title: 'profile-name';
+    content: var(---profile-name);
+    left: 7.1em;
+    position: absolute;
+    font-size: 0.553em;
+    visibility: visible
+}
+
+
+h2[class*="bTitle"] {
+    visibility: hidden;
+    font-size: 1.19em
+}
+
+h2[class*="bTitle"]:after {
+    --handle: 'handle';
+    content: var(--handle);
+    position: absolute;
+    color: inherit;
+    visibility: visible;
+    font-size: 0.96em
+}
+
+h2[class*="es"]:before {
+    content: "They/Them \a";
+    color: steelblue;
+    font-weight: bold
+}
