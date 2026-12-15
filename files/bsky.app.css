@@ -25,6 +25,10 @@ div[data-testid*="edItem-by"] > div > div:has(svg) + div img {
 opacity: 1
 }
 
+div[data-testid*="edItem"]:has(a[aria-labelu*="pos"]) a div[data-testid*="Image"] img {
+opacity: 0
+}
+
 div[data-testid*="adItem"] div + div a div[data-testid*="Image"] {
 opacity: 1
 }
