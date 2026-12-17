@@ -1,86 +1,87 @@
 @import "bsky.app.profile.blur";
 
-div[data-testid*="contentHide"] div[data-expoimage]{
-opacity: 0
+div[data-testid*="contentHide"] div[data-expoimage] {
+    opacity: 0
 }
 
 
-div[data-testid*="contentHide"] div[style*="-image"]{
-opacity: 0
+div[data-testid*="contentHide"] div[style*="-image"] {
+    opacity: 0
 }
 
-div[data-testid*="adItem"] div[style*="-image"]{
-opacity: 0
+div[data-testid*="adItem"] div[style*="-image"] {
+    opacity: 0
 }
 
-div[data-testid*="adItem"] button div[data-expoimage]{
-opacity: 0
+div[data-testid*="adItem"] button div[data-expoimage] {
+    opacity: 0
 }
 
-div[data-testid*="adItem"] div + div a div[data-expoimage] {
-opacity: 0
+div[data-testid*="adItem"] div+div a div[data-expoimage] {
+    opacity: 0
 }
 
-div[data-testid*="edItem-by"] > div > div:has(svg) + div img {
-opacity: 1
+div[data-testid*="edItem-by"]>div>div:has(svg)+div img {
+    opacity: 1
 }
 
-div[data-testid*="edItem"]:has(a[aria-labelu*="pos"]) a div[data-testid*="Image"] img {
-opacity: 0
+div[data-testid*="edItem"]:has(div > div + div a[aria-label*="pos"][href*="/profile/"]) a div[data-testid*="Image"] img {
+    opacity: 0
 }
 
-div[data-testid*="adItem"] div + div a div[data-testid*="Image"] {
-opacity: 1
-}
-
-/* reply image */
-div[data-testid*="adItem"] div + div a div[data-expoimage] div[data-testid*="Image"] img{
-opacity: .5;
-left: 1.9em !important
+div[data-testid*="adItem"] div+div a div[data-testid*="Image"] {
+    opacity: 1
 }
 
 /* reply image */
-div[data-testid*="adItem"] div + div div[data-testid*="Image"] img{
-opacity: .5;
-left: 1.9em !important
+div[data-testid*="adItem"] div+div a div[data-expoimage] div[data-testid*="Image"] img {
+    opacity: .5;
+    left: 1.9em !important
 }
 
-a[href*="youtu"] > div > div{
-opacity:0
+/* reply image */
+div[data-testid*="adItem"] div+div div[data-testid*="Image"] img {
+    opacity: .5;
+    left: 1.9em !important
 }
 
-a[href*="youtu"] > div > div + div{
-opacity:1
+a[href*="youtu"]>div>div {
+    opacity: 0
 }
 
-div[data-testid*="edItem-by"] > div > div:has(svg) + div img:hover, div[data-testid*="adItem"] > div + div img:hover {
-opacity: 1
+a[href*="youtu"]>div>div+div {
+    opacity: 1
 }
 
-div[data-testid*="contentHide"]  div[data-expoimage]:hover{
-opacity: 1
+div[data-testid*="edItem-by"]>div>div:has(svg)+div img:hover,
+div[data-testid*="adItem"]>div+div img:hover {
+    opacity: 1
 }
 
-div[data-testid*="adItem"] div[data-expoimage="true"]:hover{
-opacity:1
+div[data-testid*="contentHide"] div[data-expoimage]:hover {
+    opacity: 1
 }
 
-div[data-testid*="contentHide"] div[style*="-image"]:hover{
-opacity: 1
+div[data-testid*="adItem"] div[data-expoimage="true"]:hover {
+    opacity: 1
 }
 
-div[data-testid*="adItem"] div[style*="-image"]:hover{
-opacity: 1
+div[data-testid*="contentHide"] div[style*="-image"]:hover {
+    opacity: 1
 }
 
-div[data-testid*="adItem"]  div[data-expoimage]:hover{
-opacity: 1
+div[data-testid*="adItem"] div[style*="-image"]:hover {
+    opacity: 1
 }
 
-div[data-testid*="contentHide"] div + div div[data-expoimage*="true"]:hover{
-opacity: 1
+div[data-testid*="adItem"] div[data-expoimage]:hover {
+    opacity: 1
 }
 
-a[href*="youtu"] > div > div:hover{
-opacity:1
+div[data-testid*="contentHide"] div+div div[data-expoimage*="true"]:hover {
+    opacity: 1
+}
+
+a[href*="youtu"]>div>div:hover {
+    opacity: 1
 }
